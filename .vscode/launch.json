@@ -1,0 +1,7 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {"name": "Run File Converter", "type": "debugpy", "request": "launch",
+     "module": "streamlit", "args": ["run", "app.py"], "cwd": "${workspaceFolder}"}
+  ]
+}
